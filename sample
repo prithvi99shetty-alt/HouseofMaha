@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>houseofmaha</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #fbf7f0;
+            color: #282321;
+        }
+
+        header {
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e9dfd2;
+        }
+
+        .logo {
+            color: #5b1727;
+            font-size: 27px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #282321;
+            font: 13px Arial, sans-serif;
+            text-transform: uppercase;
+        }
+
+        .hero {
+            min-height: 520px;
+            padding: 90px 8%;
+            display: flex;
+            align-items: center;
+            color: white;
+            background:
+                linear-gradient(90deg, rgba(35,15,19,.76), rgba(35,15,19,.12)),
+                url("https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=85")
+                center/cover;
+        }
+
+        .hero-content {
+            max-width: 520px;
+        }
+
+        .eyebrow {
+            color: #e8cf9e;
+            font: 12px Arial, sans-serif;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(42px, 6vw, 72px);
+            font-weight: normal;
+            margin: 18px 0;
+        }
+
+        .hero p {
+            font: 16px/1.7 Arial, sans-serif;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 25px;
+            background: #c5a36a;
+            color: #241719;
+            text-decoration: none;
+            font: 12px Arial, sans-serif;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        section {
+            padding: 68px 7%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading span {
+            color: #c5a36a;
+            font: 11px Arial, sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            color: #5b1727;
+            font-size: 36px;
+            font-weight: normal;
+            margin: 10px 0;
+        }
+
+        .intro {
+            max-width: 620px;
+            margin: auto;
+            color: #6e625b;
+            font: 14px/1.8 Arial, sans-serif;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .product {
+            background: white;
+        }
+
+        .product img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 18px;
+            text-align: center;
+        }
+
+        .product h3 {
+            color: #5b1727;
+            font-size: 21px;
+            font-weight: normal;
+            margin-bottom: 8px;
+        }
+
+        .product p {
+            color: #81766e;
+            font: 12px Arial, sans-serif;
+        }
+
+        .story {
+            background: #f0e8dc;
+            text-align: center;
+        }
+
+        .story p {
+            max-width: 700px;
+            margin: 15px auto;
+            color: #655951;
+            font: 15px/1.9 Arial, sans-serif;
+        }
+
+        footer {
+            background: #32151e;
+            color: #f8eee2;
+            padding: 38px 7%;
+            text-align: center;
+        }
+
+        footer .logo {
+            color: #f2d9ae;
+        }
+
+        footer p {
+            font: 12px Arial, sans-serif;
+            margin-top: 12px;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            .hero {
+                min-height: 440px;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+            }
+
+            .product img {
+                height: 390px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HOUSE OF MAHA</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#story">Our Story</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="eyebrow">
+                    Tradition, woven beautifully
+                </div>
+
+                <h1>Elegance in<br>every weave.</h1>
+
+                <p>
+                    Discover sarees that celebrate timeless
+                    craftsmanship, thoughtful details and
+                    the beauty of every occasion.
+                </p>
+
+                <a href="#collection" class="button">
+                    Explore the collection
+                </a>
+            </div>
+        </section>
+
+        <section id="collection">
+
+            <div class="section-heading">
+                <span>Curated for you</span>
+                <h2>The Collection</h2>
+
+                <p class="intro">
+                    A considered selection of classic drapes
+                    for celebrations, meaningful moments
+                    and everyday elegance.
+                </p>
+            </div>
+
+            <div class="products">
+
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85"
+                         alt="Traditional saree">
+
+                    <div class="product-info">
+                        <h3>Soft Silk</h3>
+                        <p>Graceful drapes with a luxurious feel</p>
+                    </div>
+                </article>
+
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85"
+                         alt="Elegant saree">
+
+                    <div class="product-info">
+                        <h3>Banarasi Edit</h3>
+                        <p>Rich details for special occasions</p>
+                    </div>
+                </article>
+
+                <article class="product">
+                    <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e8?auto=format&fit=crop&w=900&q=85"
+                         alt="Festive saree">
+
+                    <div class="product-info">
+                        <h3>Festive Classics</h3>
+                        <p>Timeless styles made to be treasured</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="story" id="story">
+
+            <div class="section-heading">
+                <span>A little about us</span>
+                <h2>Woven with meaning.</h2>
+            </div>
+
+            <p>
+                House of Maha brings together the charm
+                of traditional Indian sarees and a modern
+                eye for style. Each drape is an invitation
+                to celebrate your story, your way.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <div class="logo">HOUSE OF MAHA</div>
+
+        <p>For enquiries and orders, connect with us.</p>
+
+        <p>
+            © 2026 House of Maha. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
